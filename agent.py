@@ -47,10 +47,10 @@ model.eval()
 # =========================
 # Settings
 # =========================
-MAX_NEW_TOKENS = 700  # Allow longer multi-line/code responses
+MAX_NEW_TOKENS = 400 # Allow longer multi-line/code responses
 TEMPERATURE = 0.4  # Lower temperature gives more stable CPU-trained output
 MAX_HISTORY_CHARS = 1000
-TYPE_DELAY = 0.015  # mas mababa = mas mabilis mag-type
+TYPE_DELAY = 0.010  # mas mababa = mas mabilis mag-type
 
 # =========================
 # Helpers
@@ -101,14 +101,17 @@ def generate_response(prompt: str, history: str = "") -> str:
     """
     Generate text based on the prompt using a format similar to data/train.txt.
     """
+
     full_prompt = build_model_prompt(prompt)
 
+    # Encode the prompt
     encoded = encode(full_prompt)
     if not encoded:
         return "I cannot understand this prompt because the characters were not in the training data."
 
     context = torch.tensor([encoded], dtype=torch.long, device=device)
 
+    # Generate response
     with torch.no_grad():
         generated = model.generate(
             context,
@@ -117,20 +120,37 @@ def generate_response(prompt: str, history: str = "") -> str:
         )[0].tolist()
 
     full_output = decode(generated)
-    
-    # Remove the formatted model prompt from the output
+
+    # Remove the prompt from the generated output
     if full_output.startswith(full_prompt):
         reply = full_output[len(full_prompt):].strip()
     else:
         reply = full_output.strip()
-    
-    # Keep blank lines and code blocks, but stop if generation drifts into
-    # another training entry.
-    next_topic_pos = reply.find("\nTopic:")
-    if next_topic_pos != -1:
-        reply = reply[:next_topic_pos].strip()
 
-    # Limit very long output without destroying normal code formatting.
+    # Remove "Answer:" if present
+    if reply.startswith("Answer:"):
+        reply = reply.replace("Answer:", "", 1).strip()
+
+    # Stop at END marker
+    if "<END>" in reply:
+        reply = reply.split("<END>")[0].strip()
+
+    # Stop if another Question begins
+    next_question = reply.find("\nQuestion:")
+    if next_question != -1:
+        reply = reply[:next_question].strip()
+
+    # Stop if another Topic begins
+    next_topic = reply.find("\nTopic:")
+    if next_topic != -1:
+        reply = reply[:next_topic].strip()
+
+    # Stop if another Answer begins
+    next_answer = reply.find("\nAnswer:")
+    if next_answer != -1:
+        reply = reply[:next_answer].strip()
+
+    # Limit very long responses
     if len(reply) > 1200:
         reply = reply[:1200].rstrip() + "..."
 
