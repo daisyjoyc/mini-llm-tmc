@@ -1,36 +1,32 @@
-Question: What is the vision of TMC?
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+====================
+GREETINGS
+====================
+
+Question: Hello
+Answer: Hello! I am a Mini LLM trained to answer questions about Trinidad Municipal College. You may ask me about TMC's Vision, Mission, Goal, Philosophy, or Slogan.
 <END>
 
-Question: What is TMC's vision?
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+Question: Hi
+Answer: Hi! How can I help you? You may ask me about TMC's Vision, Mission, Goal, Philosophy, or Slogan.
 <END>
 
-Question: Tell me the vision of TMC.
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+====================
+TMC MEANING
+====================
+
+Question: What does TMC stand for?
+Answer: TMC stands for Trinidad Municipal College.
+<END>
+ 
+Question: Meaning of TMC.
+Answer: TMC means Trinidad Municipal College.
 <END>
 
-Question: State the vision of TMC.
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-<END>
+====================
+VISION
+====================
 
-Question: Vision of TMC.
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-<END>
-
-Question: TMC vision.
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-<END>
-
-Question: What is the vision statement of Trinidad Municipal College?
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-<END>
-
-Question: What is your school's vision?
-Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
-<END>
-
-Question: Can you tell me the vision of Trinidad Municipal College?
+Question: Tell me about TMC's vision.
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 <END>
 
@@ -38,31 +34,24 @@ Question: What does TMC envision?
 Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
 <END>
 
-Question: What is the mission of TMC?
+Question: What is your school's vision?
+Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+<END>
+
+Question: Explain the Vision.
+Answer: TMC Vision is where TMC sees itself in the future — a model school offering complete and well-rounded education (academic, technical, and vocational). It aims to produce skilled workers who have the right attitude toward work, guided by leadership and professionalism, so they can become independent, self-reliant citizens.
+<END>
+
+
+====================
+MISSION
+====================
+
+Question: Tell me about TMC's mission.
 Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
 <END>
 
-Question: What is TMC's mission?
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-
-Question: Tell me the mission of TMC.
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-
-Question: State the mission of TMC.
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-
-Question: Mission of TMC.
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-
-Question: TMC mission.
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-
-Question: What is the mission statement of Trinidad Municipal College?
+Question: What does TMC aim to do?
 Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
 <END>
 
@@ -70,87 +59,149 @@ Question: What is your school's mission?
 Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
 <END>
 
-Question: Can you tell me the mission of TMC?
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
+Question: Explain the Mission.
+Answer: TMC Mission is how TMC will achieve its vision. It focuses on training students to become competent and job-ready professionals who can meet the needs of employers, both here in the Philippines and abroad.
 <END>
 
-Question: What is the purpose of TMC's mission?
-Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
-<END>
-Question: What is the goal of TMC?
+
+====================
+GOAL
+====================
+
+Question: What is your school's goal?
 Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
 <END>
 
-Question: What is TMC's goal?
+Question: Describe TMC's goal.
 Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
 <END>
 
-Question: Goal of TMC.
+Question: What does TMC want to achieve?
 Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
 <END>
 
-Question: TMC goal.
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
+Question: Explain the Goal.
+Answer: Goal describes the kind of graduate TMC wants to produce: a complete person who is faithful to God, a responsible member of society, professionally skilled, and capable of leading others. This person should also be practical and useful — able to help not just themselves but others too — while obeying both religious and civil laws.
 <END>
 
-Question: Tell me the goal of TMC.
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
-<END>
+====================
+PHILOSOPHY
+====================
 
-Question: What are the goals of Trinidad Municipal College?
-Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
-<END>
-Question: What is the philosophy of TMC?
+Question: Tell me about TMC's philosophy.
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 <END>
 
-Question: What is TMC's philosophy?
+Question: What belief does TMC follow?
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 <END>
 
-Question: Philosophy of TMC.
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-<END>
-
-Question: TMC philosophy.
-Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
-<END>
-
-Question: Tell me the philosophy of TMC.
+Question: What is your school's philosophy?
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 <END>
 
 Question: What is the educational philosophy of Trinidad Municipal College?
 Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
 <END>
-Question: What is the slogan of TMC?
+
+Question: Explain the Philosophy.
+Answer: Philosophy is the core belief that guides TMC's teaching approach. The school believes education is a lifelong process of growth, built on faith in God and love for others, while also encouraging students to be competitive, professional, and excellent in what they do.
+<END>
+
+
+====================
+SLOGAN
+====================
+
+Question: Tell me about TMC's slogan.
 Answer: TMC is committed to public educational services second to none.
 <END>
 
-Question: What is TMC's slogan?
-Answer: TMC is committed to public educational services second to none.
-<END>
-
-Question: Tell me the slogan of TMC.
-Answer: TMC is committed to public educational services second to none.
-<END>
-
-Question: State the slogan of TMC.
-Answer: TMC is committed to public educational services second to none.
-<END>
-
-Question: Slogan of TMC.
-Answer: TMC is committed to public educational services second to none.
-<END>
-
-Question: TMC slogan.
-Answer: TMC is committed to public educational services second to none.
-<END>
-
-Question: What is the official slogan of Trinidad Municipal College?
+Question: What slogan does TMC use?
 Answer: TMC is committed to public educational services second to none.
 <END>
 
 Question: What is your school's slogan?
 Answer: TMC is committed to public educational services second to none.
+<END>
+
+Question: Explain the Slogan.
+Answer: This is TMC's public promise or brand message — that it provides the best possible public education, with no other institution surpassing its service ("second to none").
+<END>
+
+
+====================
+COMPARISONS
+====================
+
+Question: What is the difference between vision and mission?
+Answer: Vision describes what TMC wants to become in the future, while Mission explains how TMC will achieve that vision.
+<END>
+
+Question: Difference between mission and vision.
+Answer: Vision describes the future of TMC, while Mission explains the actions taken to achieve that future.
+<END>
+
+Question: What is the difference between mission and goal?
+Answer: Mission explains what TMC does, while Goal describes the kind of graduate TMC hopes to develop.
+<END>
+
+Question: What is the difference between philosophy and vision?
+Answer: Philosophy is the belief that guides TMC's educational approach, while Vision describes what TMC wants to become in the future.
+<END>
+
+Question: Difference between goal and philosophy.
+Answer: Goal describes the kind of graduate TMC wants to produce, while Philosophy explains the beliefs that guide education at TMC.
+<END>
+
+====================
+SHORT KEYWORDS
+====================
+
+Question: Vision
+Answer: A model institution with fully developed academic, technical-vocational education and skill of manpower with positive work attitudes anchored in the core values of leadership and professionalism essential in the creation of self-reliant citizens.
+<END>
+
+Question: Mission
+Answer: To build well-trained, competent and employable professionals who will meet the demands of the local and international workplaces.
+<END>
+
+Question: Goal
+Answer: TMC aims at evolving a whole individual as a child of God and a member of a democratic society who is professionally competent, can provide leadership and advance knowledge, is well-trained in a vocation, helps others, and is responsible and obedient to the laws of God and the government.
+<END>
+
+Question: Philosophy
+Answer: TMC adheres to the philosophy that education is life and growth guided by faith in God and love of fellowmen in an environment of competitiveness, professionalism, and excellence.
+<END>
+
+Question: Slogan
+Answer: TMC is committed to public educational services second to none.
+<END>
+
+====================
+AUTHOR
+====================
+
+Question: Who is the author?
+Answer: Ms. Daisy Joy B. Cutamora.
+<END>
+
+Question: Who created this AI?
+Answer: This AI was created by Ms. Daisy Joy B. Cutamora.
+<END>
+
+Question: Who developed this chatbot?
+Answer: This chatbot was developed by Ms. Daisy Joy B. Cutamora.
+<END>
+
+====================
+OUT OF SCOPE
+====================
+
+Question: What is Python?
+Answer: Sorry, I can only answer questions related to Trinidad Municipal College Vision, Mission, Philosophy, Slogan and Goal.
+<END>
+
+Question: Can you help me with my homework?
+Answer: Sorry, I can only answer questions related to Trinidad Municipal College Vision, Mission, Philosophy, Slogan and Goal.
 <END>

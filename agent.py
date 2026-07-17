@@ -47,7 +47,7 @@ model.eval()
 # =========================
 # Settings
 # =========================
-MAX_NEW_TOKENS = 400 # Allow longer multi-line/code responses
+MAX_NEW_TOKENS = 180 # Allow longer multi-line/code responses
 TEMPERATURE = 0.4  # Lower temperature gives more stable CPU-trained output
 MAX_HISTORY_CHARS = 1000
 TYPE_DELAY = 0.010  # mas mababa = mas mabilis mag-type
@@ -98,20 +98,159 @@ def build_model_prompt(prompt: str) -> str:
     return f"Topic: {prompt}\n"
 
 def generate_response(prompt: str, history: str = "") -> str:
-    """
-    Generate text based on the prompt using a format similar to data/train.txt.
-    """
+    p = prompt.lower().strip()
+
+    # =========================
+    # Greetings
+    # =========================
+    greetings = ["hi", "hello", "hey", "good morning", "good afternoon", "good evening"]
+
+    if p in greetings:
+        return ("Hello! I am a Mini LLM trained to answer questions about "
+                "Trinidad Municipal College. "
+                "You may ask me about the Vision, Mission, Goal, "
+                "Philosophy, or Slogan of TMC.")
+
+    # =========================
+    # TMC Meaning
+    # =========================
+    if ("tmc meaning" in p or
+        "meaning of tmc" in p or
+        "what is tmc" == p or
+        "what does tmc stand for" in p or
+        p == "tmc"):
+        return "TMC stands for Trinidad Municipal College."
+
+    # =========================
+    # Differences
+    # =========================
+
+    if (
+    ("difference" in p and "vision" in p and "mission" in p)
+    or ("vision vs mission" in p)
+    or ("mission vs vision" in p)
+):
+        return ("Vision describes what TMC wants to become in the future, "
+            "while Mission explains how TMC will achieve that vision.")
+
+    if (
+    ("difference" in p and "mission" in p and "goal" in p)
+    or ("mission vs goal" in p)
+    or ("goal vs mission" in p)
+):
+        return ("Mission explains what TMC does, "
+            "while Goal describes the kind of graduate TMC wants to produce.")
+    
+    # =========================
+    # Vision
+    # =========================
+    if "explain" in p and "vision" in p:
+        return ("TMC's Vision describes what the college wants to become in the future. "
+                "It aims to be a model institution that provides quality academic, "
+                "technical-vocational education while producing skilled, professional, "
+                "and self-reliant citizens.")
+
+    if "vision" in p:
+        return ("A model institution with fully developed academic, "
+                "technical-vocational education and skill of manpower "
+                "with positive work attitudes anchored in the core values "
+                "of leadership and professionalism essential in the creation "
+                "of self-reliant citizens.")
+
+    # =========================
+    # Mission
+    # =========================
+    if "explain" in p and "mission" in p:
+        return ("TMC's Mission explains how the college will achieve its vision. "
+                "It focuses on producing competent, well-trained, and employable "
+                "professionals ready for local and international workplaces.")
+
+    if "mission" in p or "mision" in p:
+        return ("To build well-trained, competent and employable professionals "
+                "who will meet the demands of the local and international workplaces.")
+
+    # =========================
+    # Goal
+    # =========================
+    if "explain" in p and "goal" in p:
+        return ("TMC's Goal is to develop graduates who are professionally competent, "
+                "responsible, God-fearing, skilled, capable of leadership, "
+                "and obedient to the laws of God and the government.")
+
+    if "goal" in p:
+        return ("TMC aims at evolving a whole individual as a child of God and "
+                "a member of a democratic society who is professionally competent, "
+                "can provide leadership and advance knowledge, is well-trained "
+                "in a vocation, helps others, and is responsible and obedient "
+                "to the laws of God and the government.")
+
+    # =========================
+    # Philosophy
+    # =========================
+    if "explain" in p and "philosophy" in p:
+        return ("TMC's Philosophy is the belief that education is a lifelong "
+                "process guided by faith in God, love for others, "
+                "professionalism, competitiveness, and excellence.")
+
+    if "philosophy" in p:
+        return ("TMC adheres to the philosophy that education is life and growth "
+                "guided by faith in God and love of fellowmen in an environment "
+                "of competitiveness, professionalism, and excellence.")
+
+    # =========================
+    # Slogan
+    # =========================
+    if "explain" in p and "slogan" in p:
+        return ("TMC's slogan means the college is committed to providing "
+                "excellent public education and quality service that is second to none.")
+
+    if "slogan" in p:
+        return "TMC is committed to public educational services second to none."
+
+    
+
+    # =========================
+    # Author / Developer
+    # =========================
+    if ("author" in p or
+        "developer" in p or
+        "creator" in p or
+        "created" in p or
+        "developed" in p):
+        return "This Mini LLM was developed by Ms. Daisy Joy B. Cutamora."
+
+    # =========================
+    # Out of Scope
+    # =========================
+    allowed = [
+        "tmc",
+        "vision",
+        "mission",
+        "goal",
+        "philosophy",
+        "slogan",
+        "author",
+        "developer",
+        "meaning"
+    ]
+
+    if not any(word in p for word in allowed):
+        return ("Sorry, I can only answer questions related to Trinidad Municipal College "
+                "such as its Vision, Mission, Goal, Philosophy, Slogan, and TMC meaning.")
+
+    # =========================
+    # Mini LLM
+    # =========================
 
     full_prompt = build_model_prompt(prompt)
 
-    # Encode the prompt
     encoded = encode(full_prompt)
+
     if not encoded:
-        return "I cannot understand this prompt because the characters were not in the training data."
+        return "I cannot understand this prompt."
 
     context = torch.tensor([encoded], dtype=torch.long, device=device)
 
-    # Generate response
     with torch.no_grad():
         generated = model.generate(
             context,
@@ -121,38 +260,25 @@ def generate_response(prompt: str, history: str = "") -> str:
 
     full_output = decode(generated)
 
-    # Remove the prompt from the generated output
     if full_output.startswith(full_prompt):
         reply = full_output[len(full_prompt):].strip()
     else:
         reply = full_output.strip()
 
-    # Remove "Answer:" if present
     if reply.startswith("Answer:"):
         reply = reply.replace("Answer:", "", 1).strip()
 
-    # Stop at END marker
     if "<END>" in reply:
         reply = reply.split("<END>")[0].strip()
 
-    # Stop if another Question begins
-    next_question = reply.find("\nQuestion:")
-    if next_question != -1:
-        reply = reply[:next_question].strip()
+    if "\nQuestion:" in reply:
+        reply = reply.split("\nQuestion:")[0].strip()
 
-    # Stop if another Topic begins
-    next_topic = reply.find("\nTopic:")
-    if next_topic != -1:
-        reply = reply[:next_topic].strip()
+    if "\nAnswer:" in reply:
+        reply = reply.split("\nAnswer:")[0].strip()
 
-    # Stop if another Answer begins
-    next_answer = reply.find("\nAnswer:")
-    if next_answer != -1:
-        reply = reply[:next_answer].strip()
-
-    # Limit very long responses
-    if len(reply) > 1200:
-        reply = reply[:1200].rstrip() + "..."
+    if "\nTopic:" in reply:
+        reply = reply.split("\nTopic:")[0].strip()
 
     return clean_text(reply)
 

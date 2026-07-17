@@ -12,16 +12,16 @@ device = "cuda" if torch.cuda.is_available() else "cpu"
 # Good default for AMD Ryzen 3 PRO 2200G with 32GB RAM.
 if device == "cpu":
     batch_size = 16  # Lower to 8 if training becomes too slow
-    block_size = 128  # Context length used during training
-    max_iters = 5000  # More iterations help the small model learn better
-    eval_interval = 500  
-    learning_rate = 3e-4
-    eval_iters = 10  # Reasonable evaluation
+    block_size = 256  # Context length used during training
+    max_iters = 4000  # More iterations help the small model learn better
+    eval_interval = 250  
+    learning_rate = 2e-4
+    eval_iters = 20  # Reasonable evaluation
     
     n_embd = 128  # Must be divisible by n_head
     n_head = 4
     n_layer = 4
-    dropout = 0.1
+    dropout = 0.2
     print(f"Using device: {device} (CPU-optimized but capable)")
     print(f"Settings: batch={batch_size}, context={block_size}, embd={n_embd}, layers={n_layer}, iters={max_iters}")
 else:
@@ -30,13 +30,13 @@ else:
     block_size = 256
     max_iters = 15000
     eval_interval = 500  
-    learning_rate = 3e-4
+    learning_rate = 2e-4  
     eval_iters = 100
     
     n_embd = 256
     n_head = 8
     n_layer = 6
-    dropout = 0.1
+    dropout = 0.2
     print(f"Using device: {device} (GPU-optimized settings)")
 
 torch.manual_seed(1337)
@@ -144,6 +144,7 @@ os.makedirs("checkpoints", exist_ok=True)
 
 checkpoint = {
     "model_state_dict": model.state_dict(),
+    "optimizer_state_dict": optimizer.state_dict(),
     "stoi": stoi,
     "itos": itos,
     "vocab_size": vocab_size,
@@ -153,6 +154,8 @@ checkpoint = {
         "n_head": n_head,
         "n_layer": n_layer,
         "dropout": dropout,
+        "batch_size": batch_size,
+        "learning_rate": learning_rate,
     }
 }
 
